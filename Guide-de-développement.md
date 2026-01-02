@@ -14,6 +14,7 @@ Ce guide est destiné aux développeurs qui auront à maintenir le code source. 
 6. [Scripts npm](#scripts-npm)
 7. [Pistes d'évolution](#pistes-dévolution)
 8. [Issues connues](#issues-connues)
+9. [Contribuer](#contribuer)
 
 ---
 
@@ -325,6 +326,27 @@ Voir la liste complète sur GitHub : [Issues](https://github.com/malcolm-a/GL02_
 4. Lancer les tests : `npm test`
 5. Créer une Pull Request
 
+### Commits
+
+Le style de commits recommandé est celui des *conventional commits*. La syntaxe est la suivante : 
+
+
+`catégorie(scope): message`
+
+Par exemple : `feat(api): send an email to the customer when a product is shipped
+
+Les principales catégories sont : 
+
+`feat` : ajout d'une nouvelle fonctionnalité
+`fix` : résolution d'un bug ou d'un problème
+`refactor` : refactorisation ou changement qui n'affecte pas la sortie mais l'organisation du code
+`style` : changement lié au style ou formatage du code
+`docs` : changement lié à la documentation (docs, commentaires, README, etc.)
+`test` : développement lié aux tests
+`chore` : autres changements (par exemple, modification du fichier .gitignore)
+
+Un exemple bien fourni de ce style de commits est disponible [ici](https://www.conventionalcommits.org/en/v1.0.0/).
+
 ---
 
-*Dernière mise à jour : 31/12/2025*
+*Dernière mise à jour : 02/01/2025*
