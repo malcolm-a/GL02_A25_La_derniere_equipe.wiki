@@ -338,11 +338,17 @@ Par exemple : `feat(api): send an email to the customer when a product is shippe
 Les principales catégories sont : 
 
 `feat` : ajout d'une nouvelle fonctionnalité
+
 `fix` : résolution d'un bug ou d'un problème
+
 `refactor` : refactorisation ou changement qui n'affecte pas la sortie mais l'organisation du code
+
 `style` : changement lié au style ou formatage du code
+
 `docs` : changement lié à la documentation (docs, commentaires, README, etc.)
+
 `test` : développement lié aux tests
+
 `chore` : autres changements (par exemple, modification du fichier .gitignore)
 
 Un exemple bien fourni de ce style de commits est disponible [ici](https://www.conventionalcommits.org/en/v1.0.0/).
