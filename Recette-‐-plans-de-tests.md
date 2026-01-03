@@ -7,7 +7,7 @@
 
 ## Informations générales
 
-- ### **Auteurs** :   ARIDORY Malcolm   COIFFIN Nina   JORON Paul   PEYRELONGUE Côme   VLASOV Oleksander
+- ### **Auteurs** :   ARIDORY Malcolm   COIFFIN Nina   JORON Paul   PEYRELONGUE Côme   VLASOV Oleksandr
 
 
 - ### **Date** : 10/12/2025
